@@ -1,16 +1,37 @@
+# Unreal generated
 Binaries/
 Intermediate/
 Saved/
 DerivedDataCache/
-.vs/
+Build/
+DerivedDataCache*/
 *.VC.db
-*.sln
+*.VC.opendb
 *.opensdf
 *.sdf
 *.suo
+*.ipch
+*.pdb
+*.obj
+
+# Project files (regenerate from .uproject)
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.user
+
+# IDE / editor
+.vs/
 .idea/
 .vscode/
-*.user
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
 *.log
 *.tmp
-Build/
+*.stackdump
