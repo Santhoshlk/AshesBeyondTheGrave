@@ -3,8 +3,8 @@ Binaries/
 Intermediate/
 Saved/
 DerivedDataCache/
-Build/
 DerivedDataCache*/
+Build/
 *.VC.db
 *.VC.opendb
 *.opensdf
@@ -13,6 +13,25 @@ DerivedDataCache*/
 *.ipch
 *.pdb
 *.obj
+
+# Packaged builds and cooked data
+Packaged/
+Windows/
+WindowsNoEditor/
+Releases/
+*.pak
+*.ucas
+*.utoc
+*.sig
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Archives dropped into the project
+*.zip
+*.7z
+*.rar
 
 # Project files (regenerate from .uproject)
 *.sln
